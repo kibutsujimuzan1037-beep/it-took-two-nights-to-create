@@ -1,0 +1,14 @@
+def eid_mubarak():
+    name = "Rinthi"
+    return f"""🌙✨ Eid Mubarak ✨🌙
+
+Dear {name} 😊
+
+Wishing you a very happy Eid filled with joy, laughter, and sweet moments 🍬✨  
+Stay as cute and cheerful as you are, and keep smiling always 💖  
+
+May this Eid bring you happiness, success, and lots of good memories with loved ones 🤍  
+
+Eid Mubarak once again! 🌙"""
+
+print(eid_mubarak())
